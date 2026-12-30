@@ -1,5 +1,4 @@
 const express = require('express');
-const bodyParser = require('body-parser');
 import cors from 'cors';
 const models = require('./models')
 const app = express();
@@ -83,7 +82,7 @@ app.use(
   })
 );
 
-app.use(bodyParser.urlencoded({ extended: false }))
+app.use(express.urlencoded({ extended: false }))
 
 app.get('/', (req, res) => {
   return res.status(200).json({ msg: 'Hello Boo'});

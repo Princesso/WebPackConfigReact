@@ -21,6 +21,7 @@
   },
   "homepage": "https://github.com/Princesso/APrep#readme",
   "devDependencies": {
+    "@babel/cli": "^7.29.20",
     "@babel/core": "^7.29.21",
     "@babel/node": "^7.29.17",
     "@babel/preset-env": "^7.29.20",
@@ -33,14 +34,10 @@
     "webpack-dev-server": "^6.4.1"
   },
   "dependencies": {
-    "@babel/cli": "^7.1.2",
-    "body-parser": "^1.20.9",
     "cors": "^2.8.6",
     "ejs": "^3.1.10",
     "express": "^4.22.3",
-    "history": "^4.7.2",
     "pg": "^8.23.1",
-    "pg-hstore": "^2.3.4",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router-dom": "^7.18.8",
