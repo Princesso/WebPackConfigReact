@@ -4,31 +4,38 @@ const HtmlWebpackPlugin = require('html-webpack-plugin');
 module.exports = {
   entry: './src/index.js',
   output: {
-    path: path.join(__dirname, '/dist'),
-    filename: 'main.js'
+    path: path.join(__dirname, 'dist'),
+    filename: 'main.js',
+    publicPath: '/',
+    clean: true
   },
-  module:{
+  resolve: {
+    extensions: ['.js', '.jsx', '.json']
+  },
+  module: {
     rules: [
       {
         test: /\.js$/,
         exclude: /node_modules/,
         use: {
-          loader: 'babel-loader',
-          options: {
-            presets: ['@babel/preset-env']
-          }
+          loader: 'babel-loader'
         }
-      },
+      }
     ]
   },
   plugins: [
-    new HtmlWebpackPlugin ({
+    new HtmlWebpackPlugin({
       template: './src/index.html'
     })
   ],
   devServer: {
-    proxy: {
-      '/api': 'http://localhost:8080'
-    }
+    port: 3000,
+    historyApiFallback: true,
+    proxy: [
+      {
+        context: ['/api'],
+        target: 'http://localhost:8080'
+      }
+    ]
   }
-}
+};

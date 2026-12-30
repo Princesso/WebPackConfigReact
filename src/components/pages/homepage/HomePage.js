@@ -1,5 +1,5 @@
 import React from 'react'
-import {BrowserRouter, Link} from 'react-router-dom'
+import {Link} from 'react-router-dom'
 import styled from 'styled-components'
 import Header from '../../shared/header'
 import Footer from '../../shared/footer'
