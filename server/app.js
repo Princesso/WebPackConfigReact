@@ -29,6 +29,7 @@ app.use('/task', taskRoute)
 app.use('/employee',employeeRoute)
 
 //to add to task table
+// eslint-disable-next-line no-unused-vars -- tutorial example
 const task = models.task.build({
   title: "Cook",
   description: "cook food",
